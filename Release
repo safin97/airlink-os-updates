@@ -1,0 +1,21 @@
+Architectures: amd64
+Date: Tue, 22 Dec 2026 07:40:18 +0000
+Description: AirLink OS updates
+Label: AirLink OS
+Origin: AirLink OS
+MD5Sum:
+ 5ff2dd8455cafe5f2f3dd568bf86821e             2860 Packages
+ e1fade39d9884e9193a64370ebacf670             1074 Packages.gz
+ 3635de82023de555f7e4b521337426f4              128 Release
+SHA1:
+ f45a7d3c16596f61dae52715af102d84ee2a5e20             2860 Packages
+ 05643bd2ecedfe16c7b0359432f2c9cdd646b0a4             1074 Packages.gz
+ b11d2abd44fd5bdc55e248a176b6757b6292a8fc              128 Release
+SHA256:
+ 5a206913f97dd3d1d31045244241d41f38f48b9e856dcbc619c215d231a7ab08             2860 Packages
+ 12e11fa25adb88a05ac9c53d57af59847be0c650f346bc35cfbbf57eb59aafab             1074 Packages.gz
+ c82e592ef28f64a2e48474270384ff21a8c478f971d365a8ffd8c075ec1b7931              128 Release
+SHA512:
+ a551ea0d38f93962355d19b1648c84301cb1c00238f1e3d886f1613acb9ad027cf2524d76883fa61dc8bbadd8eab6fc7c38e661cc14e4414e8f1835c26477467             2860 Packages
+ 47a7a06987a417c7b0cfdad5fa72323e19e8f87180f917427793b3c5537007fa0b7b2c00dd47854a48c018f3d323ad80e0743466da9b0fcfca01ecf7e409bae9             1074 Packages.gz
+ 7c3200ac7b0b7a63f2d8b8d956091b18fab8ca3c5bfea83159076c78e401c9c2b32dd4a7ab869390df0984620d225e633370d2df27afed13098e0060b816ab1c              128 Release
